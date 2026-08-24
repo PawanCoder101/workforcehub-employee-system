@@ -1,0 +1,125 @@
+  body {
+        margin: 0;
+        height: 100vh;
+        font-family: 'Poppins', sans-serif;
+
+        /* Background Image */
+        background: 
+          linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+          url('../images/login-bg.jpg');
+        background-size: cover;
+        background-position: center;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .login-card {
+        width: 420px;
+        padding: 40px 35px;
+
+        /* Glass Effect */
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+
+        border-radius: 16px;
+        border: 1px solid rgba(255,255,255,0.3);
+        box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+
+        color: #fff;
+    }
+
+    .login-title {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .login-title h3 {
+        font-weight: 600;
+        margin-bottom: 5px;
+        color: #fff;
+    }
+
+    .login-title p {
+        font-size: 14px;
+        color: rgba(255,255,255,0.8);
+    }
+
+    .form-label {
+        font-size: 13px;
+        font-weight: 500;
+        color: #fff;
+    }
+
+    .form-control {
+        padding: 12px;
+        border-radius: 8px;
+        font-size: 14px;
+
+        background: rgba(255,255,255,0.2);
+        border: 1px solid rgba(255,255,255,0.4);
+        color: #fff;
+    }
+
+    .form-control::placeholder {
+        color: rgba(255,255,255,0.7);
+    }
+
+    .form-control:focus {
+        box-shadow: none;
+        background: rgba(255,255,255,0.25);
+        border-color: #c7c3ff;
+        color: #fff;
+    }
+
+    .forgot {
+        text-align: right;
+        font-size: 13px;
+        margin-top: -8px;
+        margin-bottom: 15px;
+    }
+
+    .forgot a {
+        color: #ddd;
+        text-decoration: none;
+    }
+
+    .forgot a:hover {
+        text-decoration: underline;
+    }
+
+    .btn-login {
+        width: 100%;
+        padding: 12px;
+        background: #6c63ff;
+        border: none;
+        border-radius: 8px;
+        font-size: 15px;
+        font-weight: 500;
+        color: #fff;
+        transition: 0.3s;
+    }
+
+    .btn-login:hover {
+        background: #5a54e8;
+    }
+
+    .register-text {
+        text-align: center;
+        margin-top: 20px;
+        font-size: 14px;
+        color: rgba(255,255,255,0.9);
+    }
+
+    .register-text a {
+        color: #fff;
+        font-weight: 500;
+        text-decoration: underline;
+    }
+
+    .alert {
+        font-size: 13px;
+        padding: 6px 10px;
+    }
